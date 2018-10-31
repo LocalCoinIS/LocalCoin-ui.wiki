@@ -17,8 +17,8 @@ https://dev.localcoin.is/en/latest/llc_guide/tutorials/distributed-access-hostin
 https://dev.localcoin.is/en/latest/llc_guide/tutorials/distributed-access-hosting.html#install-letsencrypt
 
 
-#### 5th step
-Add SSL to Nginx settings https://dev.localcoin.is/en/latest/llc_guide/tutorials/distributed-access-hosting.html#add-ssl-to-nginx-settings
+#### 5th step - Add SSL to Nginx settings
+https://dev.localcoin.is/en/latest/llc_guide/tutorials/distributed-access-hosting.html#add-ssl-to-nginx-settings
 
 
 #### 6th step - SSL test
