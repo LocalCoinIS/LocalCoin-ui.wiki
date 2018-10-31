@@ -4,7 +4,8 @@ wget https://localcoin.is/sources/witness-wallet_linuxbin_v1.tar.gz
 tar -xvf witness-wallet_linuxbin_v1.tar.gz
 cd witness-wallet_linuxbin/witness_node
 ```
-### 2nd step - Starting the node and witness registration process, read this: http://dev.localcoin.is/en/latest/llc_guide/tutorials/witness_node.html#howto-become-active-witness
+### 2nd step - Starting the node and witness registration process, read this:
+http://dev.localcoin.is/en/latest/llc_guide/tutorials/witness_node.html#howto-become-active-witness
 
 ### 3rd step - Setup NGINX read this: 
 https://dev.localcoin.is/en/latest/llc_guide/tutorials/distributed-access-hosting.html#install-nginx
