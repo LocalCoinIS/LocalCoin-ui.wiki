@@ -7,10 +7,6 @@ cd witness-wallet_linuxbin/witness_node
 ```
 ### 2nd step
 Starting the node and witness registration process, read this: http://dev.localcoin.is/en/latest/llc_guide/tutorials/witness_node.html#howto-become-active-witness
-но в первой строчке замени код на такой:
-```
-$ programs/witness_node/witness_node --genesis-json genesis.json -s moscow.localcoin.is:11010 --rpc-endpoint 127.0.0.1:8090
-```
 
 ### 3rd step
 Setup NGINX read this: https://dev.localcoin.is/en/latest/llc_guide/tutorials/distributed-access-hosting.html#install-nginx
