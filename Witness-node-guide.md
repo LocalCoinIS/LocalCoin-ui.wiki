@@ -1,4 +1,4 @@
-### 1st step
+#### 1st step
 Download and start Linux application using compiled binaries.
 ```
 wget https://localcoin.is/sources/witness-wallet_linuxbin_v1.tar.gz
