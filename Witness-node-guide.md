@@ -1,6 +1,6 @@
 **Witness node requirements** 
 
-1. In order to run a Witness node you will need a **minimum balance of 100k LLC and the lifetime subscription**.
+1. **Minimum balance of 100k LLC and the lifetime subscription**.
 2. If your balance goes lower than 100k LLC, your witness node will become inactive, even if you have enough votes.
 3. If your node goes offline it will become inactive even if you have 100k LLC balance and enough votes - **keep your node running at all time 24/7.**
 
