@@ -1,3 +1,8 @@
+**Witness node requirements** 
+In order to run a Witness node you will need a minimum balance of 100k LLC and the lifetime subscription.
+if your balance goes lower than 100k LLC, your witness node will become inactive, even if you have enough votes.
+If your node goes offline it will become inactive even if you have 100k LLC balance and enough votes - keep your node running at all time 24/7.
+
 #### 1st step - Download and start Linux application using compiled binaries.
 ```
 wget https://localcoin.is/sources/witness-wallet_linuxbin_v1.tar.gz
