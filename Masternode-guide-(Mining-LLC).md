@@ -1,0 +1,2 @@
+In order to run a Masternode you will need a minimum balance of 5000 LLC and the lifetime subscription
+to get a lifetime
